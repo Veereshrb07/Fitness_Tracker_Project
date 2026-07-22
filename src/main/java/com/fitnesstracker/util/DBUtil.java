@@ -7,7 +7,7 @@ import java.sql.SQLException;
 public class DBUtil {
     private static final String URL = "jdbc:mysql://localhost:3306/fitness_db";
     private static final String USERNAME = "root";
-    private static final String PASSWORD = "Sam@2004";
+    private static final String PASSWORD = "Veeresh@2004";
     
     static {
         try {
